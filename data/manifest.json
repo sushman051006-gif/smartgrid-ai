@@ -1,0 +1,41 @@
+{
+  "dataset": "SGCC Electricity Consumption Dataset",
+  "source_repository": "https://github.com/henryRDlab/ElectricityTheftDetection",
+  "revision": "8db682e65422d24689a61bd044eab7235121c5df",
+  "citation": "Zheng et al., 'Wide and Deep Convolutional Neural Networks for Electricity-Theft Detection to Secure Smart Grids,' IEEE Transactions on Industrial Informatics, 2018. DOI: 10.1109/TII.2017.2785963",
+  "acquired_at_utc": "2026-12-10T14:59:50.021400+00:00",
+  "archives": {
+    "data.z01": {
+      "path": "data/raw/archives/data.z01",
+      "size_bytes": 20971520,
+      "sha256": "c324df53c88358a50aa23fd843b1e15af06e7a20b72d901a98d957c304a52b67"
+    },
+    "data.z02": {
+      "path": "data/raw/archives/data.z02",
+      "size_bytes": 20971520,
+      "sha256": "34a30c8eea0fdfa77d58e15cd01c5593ea354ead4cc408a1b87364f6c46d4ed7"
+    },
+    "data.zip": {
+      "path": "data/raw/archives/data.zip",
+      "size_bytes": 10527833,
+      "sha256": "1e06ad5f5e13f56f2a72bea304864d259e060d6ad95b3b030a4ad050d8df82d4"
+    }
+  },
+  "extracted_csv": "data/raw/extracted/data.csv",
+  "validation": {
+    "row_count": 42372,
+    "column_count": 1036,
+    "date_column_count": 1034,
+    "date_range": {
+      "start": "2014-01-01",
+      "end": "2016-10-31"
+    },
+    "duplicate_ids_removed": 0,
+    "negative_readings_coerced": 0,
+    "label_distribution": {
+      "0": 38757,
+      "1": 3615
+    },
+    "processed_path": "data/processed/sgcc_clean.csv"
+  }
+}

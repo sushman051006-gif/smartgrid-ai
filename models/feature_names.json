@@ -1,0 +1,38 @@
+{
+  "features": [
+    "mean_kwh",
+    "min_kwh",
+    "max_kwh",
+    "std_kwh",
+    "cv_kwh",
+    "zero_fraction",
+    "missing_fraction",
+    "slope_kwh",
+    "sudden_drop_freq",
+    "weekday_mean",
+    "weekend_mean",
+    "weekday_weekend_ratio",
+    "rolling_7d_mean_last",
+    "rolling_30d_mean_last",
+    "rolling_7d_std_mean",
+    "recent_vs_past_ratio"
+  ],
+  "descriptions": {
+    "mean_kwh": "Average daily electricity consumption (kWh)",
+    "min_kwh": "Minimum daily consumption in the 90-day window",
+    "max_kwh": "Maximum daily consumption in the 90-day window",
+    "std_kwh": "Day-to-day consumption standard deviation",
+    "cv_kwh": "Consumption variability relative to the mean (CV)",
+    "zero_fraction": "Proportion of valid days with zero kWh reading",
+    "missing_fraction": "Proportion of missing readings before imputation",
+    "slope_kwh": "Overall 90-day linear trend in daily consumption",
+    "sudden_drop_freq": "Frequency of abrupt >50% day-over-day drops",
+    "weekday_mean": "Average consumption on weekdays",
+    "weekend_mean": "Average consumption on weekends",
+    "weekday_weekend_ratio": "Ratio of weekday to weekend consumption",
+    "rolling_7d_mean_last": "Average consumption over the most recent 7 days",
+    "rolling_30d_mean_last": "Average consumption over the most recent 30 days",
+    "rolling_7d_std_mean": "Average 7-day rolling consumption volatility",
+    "recent_vs_past_ratio": "Recent 30-day average compared to prior 60 days"
+  }
+}

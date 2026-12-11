@@ -1,0 +1,31 @@
+{
+  "model_version": "rf-sgcc-v1.0.0",
+  "algorithm": "RandomForestClassifier",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 15,
+    "min_samples_split": 5,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "random_state": 42,
+  "observation_window_days": 90,
+  "min_valid_days": 45,
+  "selected_threshold": 0.42,
+  "validation_f1_at_threshold": 0.2516,
+  "dataset_revision": "8db682e65422d24689a61bd044eab7235121c5df",
+  "trained_at_utc": "2026-12-10T15:00:32.095121+00:00",
+  "package_versions": {
+    "python": "3.11.9",
+    "scikit_learn": "1.5.1",
+    "shap": "0.46.0",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "joblib": "1.4.2"
+  },
+  "shap_verification": {
+    "verified": true,
+    "base_value": 0.500695,
+    "max_additivity_diff": 8.078260282928795e-14
+  }
+}
