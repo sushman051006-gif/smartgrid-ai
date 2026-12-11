@@ -15,9 +15,10 @@ This file consolidates all technical inputs, defaults, and operational configura
 | **Git author identity** | Conditional if not globally configured | Local `git config user.name` and `git config user.email` |
 | **Cloud / SMTP / LLM / DB password / Kaggle token** | Not required for core local application | Local SQLite (`./data/smartgrid.db`), local Random Forest + SHAP, public GitHub SGCC source |
 
-## Non-Secret Configuration Defaults (`.env.example`)
+## Non-Secret Configuration Defaults (`backend/.env.example` & `frontend/.env.example`)
 
 ```ini
+# backend/.env.example
 DATABASE_URL=sqlite:///./data/smartgrid.db
 MODEL_PATH=./models/model.joblib
 PREPROCESSOR_PATH=./models/preprocessor.joblib
@@ -26,10 +27,12 @@ METRICS_PATH=./models/metrics.json
 FRONTEND_ORIGIN=http://localhost:5173
 MAX_UPLOAD_MB=25
 MAX_UPLOAD_ROWS=50000
+
+# frontend/.env.example
 VITE_API_BASE_URL=http://localhost:8000/api
 ```
 
-> Keep any local `.env` file untracked (ignored via `.gitignore`). Never paste personal access tokens or credentials into chat or commit them to Git.
+> Keep any local `.env` files (`backend/.env`, `frontend/.env`) untracked (ignored via `.gitignore`). Never paste personal access tokens or credentials into chat or commit them to Git.
 
 ## Operational Commands
 

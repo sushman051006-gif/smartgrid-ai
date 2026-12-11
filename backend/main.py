@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import os
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from dotenv import load_dotenv
 from fastapi import FastAPI
@@ -15,6 +16,7 @@ from backend.database import init_db
 from backend.routes.api import router as api_router
 from backend.services.ml_service import ml_service
 
+load_dotenv(Path(__file__).resolve().parent / ".env")
 load_dotenv()
 
 
