@@ -34,18 +34,23 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-frontend_origin = os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")
+frontend_origin_raw = os.getenv("FRONTEND_ORIGIN", "http://localhost:5173")
+parsed_origins = [o.strip().rstrip("/") for o in frontend_origin_raw.split(",") if o.strip()]
 allowed_origins = list(
-    {
-        frontend_origin,
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    }
+    dict.fromkeys(
+        parsed_origins
+        + [
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+        ]
+    )
 )
+origin_regex = os.getenv("FRONTEND_ORIGIN_REGEX") or None
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=allowed_origins,
+    allow_origin_regex=origin_regex,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PATCH", "OPTIONS"],
     allow_headers=["*"],
