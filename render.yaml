@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: smartgrid-ai-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./data/smartgrid.db
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: FRONTEND_ORIGIN_REGEX
+        value: https://.*\.vercel\.app
+      - key: MAX_UPLOAD_MB
+        value: "25"
+      - key: MAX_UPLOAD_ROWS
+        value: "50000"
